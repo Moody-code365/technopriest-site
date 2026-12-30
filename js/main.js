@@ -150,7 +150,10 @@
       '</a>';
   }
 
+  var HIDE = ['technopriest-docs'];
+
   function render(projects) {
+    projects = (projects || []).filter(function (p) { return HIDE.indexOf(p.name) === -1; });
     if (!projects || !projects.length) {
       setState('empty', 'no public projects to show yet.');
       return;
