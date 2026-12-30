@@ -4,275 +4,99 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>MOODY · technopriest</title>
-<meta name="description" content="Filipp — sysadmin transitioning into DevOps. Night ops, WireGuard, Zabbix, home lab. Almaty, KZ." />
+<meta name="description" content="Filipp, sysadmin and DevOps engineer. Linux, networks, Proxmox, Docker, Zabbix, Terraform. Almaty, KZ." />
+<meta name="theme-color" content="#070b12" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="css/styles.css" />
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&family=JetBrains+Mono:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/styles.css?v=4" />
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
 <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png" />
 <link rel="icon" href="assets/favicon.ico" sizes="any" />
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
 </head>
 <body>
-<div class="wrap">
 
-  <!-- TOP BAR -->
-  <header class="topbar">
-    <span class="brand">
-      <img class="brand-logo" src="assets/avatar.png" alt="technopriest" width="30" height="30" />
-      <span class="handle">moody<span class="at">@</span>technopriest</span>
-    </span>
-    <span class="build-tag"><span class="dot-pulse"></span>building</span>
-  </header>
+<header class="hero">
+  <nav class="top wrap" aria-label="Sections">
+    <span class="handle">moody<b>@</b>technopriest</span>
+    <span class="nav"><a href="#skills">skills</a><a href="#projects">projects</a><a href="#contact">contact</a></span>
+  </nav>
+  <div class="wrap hero-in">
+    <div>
+      <h1>Moody <span>technopriest</span></h1>
+      <p class="role">sysadmin / devops engineer</p>
+      <p class="lead">I look after servers, networks and the people who depend on them. When something breaks, I go layer by layer until I find the real cause. Then I thank the machine spirit.</p>
+      <p class="cta">
+        <a class="btn" href="https://t.me/Mooo0dy" target="_blank" rel="noopener">Write on Telegram</a>
+        <a class="btn ghost" href="https://github.com/Moody-code365" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </div>
+    <div class="icon" aria-hidden="true">
+      <svg class="cog" id="cog" viewBox="-200 -200 400 400"></svg>
+      <img src="assets/avatar.png" alt="" width="512" height="512" />
+    </div>
+  </div>
+</header>
 
-  <!-- HERO -->
-  <section class="hero">
-    <p class="eyebrow">// <span class="ec">binary liturgy — machine-spirit: <b>awakening</b></span></p>
-    <h1 class="hero-name">
-      <span class="hl">M</span>OODY<span class="sep"> · </span><span class="sub">technopriest</span>
-    </h1>
-    <p class="hero-role">
-      <span>sysadmin</span>
-      <span class="arr">——&gt;</span>
-      <span class="end">devops engineer</span>
-    </p>
-    <div class="hero-tags">
-      <span class="htag">Linux</span>
-      <span class="htag">WireGuard</span>
-      <span class="htag">Zabbix</span>
-      <span class="htag">MikroTik</span>
-      <span class="htag">Docker</span>
-      <span class="htag">Home Lab</span>
+<main>
+  <section class="wrap split" id="about">
+    <div class="term" role="img" aria-label="Terminal: who Moody is, the path from repair to DevOps, and the state of the machine spirit">
+      <div class="term-head"><i></i><i></i><i></i><span>moody@technopriest: ~</span></div>
+      <div class="term-body" id="term"></div>
+    </div>
+    <div class="about">
+      <h2>From soldering iron to Terraform</h2>
+      <p>Trained as a technician-programmer. Started with repairing phones, laptops and PCs, ran my own repair service, then moved into systems administration.</p>
+      <p>Now on the night shift: four offices, workstations, VPN, telephony and network monitoring on a Proxmox and Docker server I set up.</p>
+      <ol class="path">
+        <li><b>Oct 2025, now</b>System administrator, four offices</li>
+        <li><b>2025</b>Own repair service</li>
+        <li><b>2024 to 2025</b>System administrator</li>
+        <li><b>2022 to 2024</b>Service engineer</li>
+      </ol>
     </div>
   </section>
 
-  <!-- TERMINAL -->
-  <div class="section">
-    <div class="sec-head">
-      <span class="sec-title">Init</span>
-      <span class="sec-line"></span>
-      <span class="sec-idx">01</span>
+  <section class="band" id="skills"><div class="wrap">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div><h3>Strong</h3><dl id="strong"></dl></div>
+      <div class="exp"><h3>Hands-on experience</h3><dl id="exp"></dl></div>
     </div>
-    <section class="term" aria-label="Terminal introduction">
-      <div class="term-head">
-        <div class="lights"><span></span><span></span><span></span></div>
-        <span class="ttitle">moody@technopriest: ~</span>
-      </div>
-      <div class="term-body" id="term"></div>
-    </section>
-  </div>
+  </div></section>
 
-  <!-- ABOUT -->
-  <div class="section">
-    <div class="sec-head">
-      <span class="sec-title">About</span>
-      <span class="sec-line"></span>
-      <span class="sec-idx">02</span>
-    </div>
-    <div class="about-kv">
-      <div class="kv">
-        <div class="kv-k">// name</div>
-        <div class="kv-v">Filipp</div>
-      </div>
-      <div class="kv">
-        <div class="kv-k">// age</div>
-        <div class="kv-v">24</div>
-      </div>
-      <div class="kv">
-        <div class="kv-k">// location</div>
-        <div class="kv-v">Almaty, KZ</div>
-      </div>
-      <div class="kv">
-        <div class="kv-k">// current role</div>
-        <div class="kv-v">Night-shift Sysadmin</div>
-      </div>
-    </div>
-    <div class="about-text">
-      <p>
-        Trained as a <span class="hl">technician-programmer</span> (4-year college).
-        Came up through freelance web development and <span class="hl">device repair</span> —
-        phones, PCs, laptops — before moving into systems administration.
-      </p>
-      <p>
-        Currently on night shift: provisioning workstations, maintaining
-        <span class="acc">WireGuard VPNs</span>, and monitoring a comms node
-        with <span class="acc">Zabbix</span>. MikroTik RouterOS is a daily tool.
-      </p>
-      <p>
-        Building a home lab to make the move into DevOps in real conditions —
-        not tutorial-land.
-      </p>
-    </div>
-  </div>
+  <section class="wrap" id="iac">
+    <h2>Infrastructure as code</h2>
+    <p class="sub">A server that can be rebuilt from a repository. No sacred steps kept only in somebody's head.</p>
+    <ol class="flow">
+      <li><b>Git</b><span>code and encrypted secrets, SOPS</span></li>
+      <li><b>Terraform</b><span>creates the virtual machine</span></li>
+      <li><b>Proxmox</b><span>runs it, Debian 13</span></li>
+      <li><b>Ansible</b><span>keys only, auto updates</span></li>
+      <li><b>Docker</b><span>ready for services</span></li>
+    </ol>
+  </section>
 
-  <!-- SKILLS -->
-  <div class="section">
-    <div class="sec-head">
-      <span class="sec-title">Skills</span>
-      <span class="sec-line"></span>
-      <span class="sec-idx">03</span>
-    </div>
-    <div class="skill-groups">
-      <div class="skill-group">
-        <div class="sg-label">// ops &amp; networking</div>
-        <div class="stags">
-          <span class="stag hot">Linux</span>
-          <span class="stag hot">Networking</span>
-          <span class="stag hot">WireGuard / VPN</span>
-          <span class="stag hot">Zabbix</span>
-          <span class="stag hot">MikroTik RouterOS</span>
-        </div>
-      </div>
-      <div class="skill-group">
-        <div class="sg-label">// tooling</div>
-        <div class="stags">
-          <span class="stag hot">Hardware / Repair</span>
-          <span class="stag hot">Git</span>
-          <span class="stag hot">Bash</span>
-        </div>
-      </div>
-      <div class="skill-group">
-        <div class="sg-label">// building now</div>
-        <div class="stags">
-          <span class="stag wip">Docker</span>
-          <span class="stag wip">Python</span>
-          <span class="stag wip">Proxmox</span>
-          <span class="stag wip">Self-hosting</span>
-          <span class="stag wip">CI/CD</span>
-        </div>
-      </div>
-      <div class="skill-group">
-        <div class="sg-label">// on the horizon</div>
-        <div class="stags">
-          <span class="stag next">Kubernetes</span>
-          <span class="stag next">Terraform</span>
-          <span class="stag next">Ansible</span>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- PROJECTS -->
-  <div class="section">
-    <div class="sec-head">
-      <span class="sec-title">Projects</span>
-      <span class="sec-line"></span>
-      <span class="sec-idx">04</span>
-    </div>
-    <div class="proj-meta">// live feed <span class="pm-sep">·</span> github api <span class="pm-arr">→</span> cloudflare worker</div>
+  <section class="band" id="projects"><div class="wrap">
+    <h2>Projects</h2>
+    <p class="sub">Live list from GitHub.</p>
     <div class="proj-grid" id="proj-grid" aria-live="polite" aria-busy="true">
-      <div class="proj-status" data-state="loading">querying github...</div>
+      <p class="proj-status">querying github...</p>
     </div>
-  </div>
+  </div></section>
 
-  <!-- HOMELAB -->
-  <div class="section">
-    <div class="sec-head">
-      <span class="sec-title">Home Lab</span>
-      <span class="sec-line"></span>
-      <span class="sec-idx">05</span>
-    </div>
-    <div class="lab-banner">
-      <div class="lb-title">under construction — the build begins</div>
-      <div class="lb-sub">3 nodes acquired · provisioning pending · lab coming online</div>
-    </div>
-    <div class="nodes-grid">
+  <section class="wrap contact" id="contact">
+    <h2>Open a channel</h2>
+    <p class="links">
+      <a href="https://t.me/Mooo0dy" target="_blank" rel="noopener"><small>Telegram</small>@Mooo0dy</a>
+      <a href="mailto:moody@technopriest.net"><small>Email</small>moody@technopriest.net</a>
+      <a href="https://github.com/Moody-code365" target="_blank" rel="noopener"><small>GitHub</small>Moody-code365</a>
+    </p>
+  </section>
+</main>
 
-      <div class="node-card">
-        <div class="node-top">
-          <span class="node-name">node-01</span>
-          <span class="node-status">
-            <span class="sdot dormant"></span>
-            <span class="st-dormant">awaiting setup</span>
-          </span>
-        </div>
-        <div class="node-role">Laptop · machine-spirit: dormant</div>
-        <div class="node-chips">
-          <span class="nchip">Intel i3 (4th gen)</span>
-        </div>
-      </div>
-
-      <div class="node-card">
-        <div class="node-top">
-          <span class="node-name">node-02</span>
-          <span class="node-status">
-            <span class="sdot dormant"></span>
-            <span class="st-dormant">awaiting setup</span>
-          </span>
-        </div>
-        <div class="node-role">Laptop · machine-spirit: dormant</div>
-        <div class="node-chips">
-          <span class="nchip">Intel i5 (4th gen)</span>
-        </div>
-      </div>
-
-      <div class="node-card">
-        <div class="node-top">
-          <span class="node-name">node-03</span>
-          <span class="node-status">
-            <span class="sdot planned"></span>
-            <span class="st-planned">planned</span>
-          </span>
-        </div>
-        <div class="node-role">Samsung A50 · flash pending</div>
-        <div class="node-chips">
-          <span class="nchip pending">postmarketOS</span>
-        </div>
-      </div>
-
-    </div>
-  </div>
-
-  <!-- LIVE METRICS -->
-  <div class="section">
-    <div class="sec-head">
-      <span class="sec-title">Live Metrics</span>
-      <span class="sec-line"></span>
-      <span class="sec-idx">06</span>
-    </div>
-    <div class="metrics-ph">
-      <div class="mph-title">real-time node stats</div>
-      <div class="mph-sub">
-        Coming online with the lab. Live metrics from home-lab nodes once the cluster is operational.
-      </div>
-      <div class="mph-bars">
-        <span></span><span></span><span></span><span></span><span></span>
-      </div>
-    </div>
-  </div>
-
-  <!-- CONTACT -->
-  <div class="section">
-    <div class="sec-head">
-      <span class="sec-title">Contact</span>
-      <span class="sec-line"></span>
-      <span class="sec-idx">07</span>
-    </div>
-    <div class="contact-wrap">
-      <a class="clink" href="https://github.com/Moody-code365" target="_blank" rel="noopener">
-        github.com/Moody-code365 <span class="arr">→</span>
-      </a>
-      <a class="clink" href="mailto:moody@technopriest.net">
-        moody@technopriest.net <span class="arr">→</span>
-      </a>
-      <!-- TODO: replace href with your Telegram handle, e.g. https://t.me/yourhandle -->
-      <a class="clink" href="https://t.me/Mooo0dy" aria-label="Telegram — handle coming soon">
-        Telegram <span class="arr">→</span>
-      </a>
-      <a class="btn-cv" href="/moody-cv.pdf" download>
-        ↓ Download CV
-      </a>
-    </div>
-  </div>
-
-  <!-- FOOTER -->
-  <footer class="footer">
-    <span class="footer-credo"><span class="fa">In nomine Omnissiae.</span> All data is sacred.</span>
-    <span>technopriest.net · v0.2</span>
-  </footer>
-
-</div>
-  <script src="js/main.js?v=3" defer></script>
+<footer class="wrap"><span>In nomine Omnissiae. All data is sacred.</span><span>Almaty, KZ</span></footer>
+<script src="js/main.js?v=4" defer></script>
 </body>
 </html>
