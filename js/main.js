@@ -176,8 +176,8 @@
   var loading;
   button.addEventListener('click', function () {
     loading = loading || Promise.all([
-      add('link', { rel: 'stylesheet', href: 'css/game.css?v=1' }),
-      add('script', { src: 'js/game.js?v=1' })
+      add('link', { rel: 'stylesheet', href: 'css/game.css?v=2' }),
+      add('script', { src: 'js/game.js?v=2' })
     ]);
     loading.then(function () { window.pullTheCable(button); }, function () { loading = null; });
   });

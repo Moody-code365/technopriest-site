@@ -17,8 +17,9 @@ img.hole { opacity: .12; }
 .cable-hud { position: absolute; inset: 0 0 auto; z-index: 2; display: flex; align-items: center; gap: 8px 28px; padding: 9px max(18px, 4vw); background: #070b12; border-bottom: 1px solid var(--line); font: 500 14px/1.4 var(--mono); }
 .cable-loss { display: flex; align-items: center; gap: 12px; flex: 1; white-space: nowrap; }
 .cable-loss i { flex: 1; max-width: 260px; height: 8px; border-radius: 4px; background: var(--line); overflow: hidden; }
-.cable-loss b { display: block; height: 100%; background: #ff6b6b; transition: width .2s; }
-.cable-hud button { margin-left: auto; cursor: pointer; font: inherit; color: var(--text); background: none; border: 1px solid #3a5878; border-radius: 6px; padding: 7px 12px; }
+.cable-hud span > b { font-weight: 700; color: var(--cyan); font-variant-numeric: tabular-nums; }
+.cable-loss i > b { display: block; height: 100%; background: #ff6b6b; transition: width .2s; }
+.cable-hud button { cursor: pointer; font: inherit; color: var(--text); background: none; border: 1px solid #3a5878; border-radius: 6px; padding: 7px 12px; }
 .cable-hud button:hover { border-color: var(--cyan); } .cable button:focus-visible { outline: 3px solid var(--cyan); outline-offset: 3px; }
 .cable-hud kbd { font: inherit; color: var(--muted); margin-left: 8px; }
 
@@ -37,8 +38,20 @@ img.hole { opacity: .12; }
 @keyframes cable-say { 70% { opacity: 1; } to { opacity: 0; transform: translate(-50%, -190%); } }
 .band-glitch { position: absolute; inset-inline: 0; backdrop-filter: hue-rotate(150deg) saturate(1.6); background: rgba(122, 167, 255, .07); }
 
+.extra.junk { background: #33475c; color: #c3d2e0; font-size: 13px; line-height: 24px; padding: 0 9px; border-radius: 4px; }
+.pkt.looped { outline-style: dashed; outline-color: #e3edf6; }
+.cable-admin em { position: absolute; left: calc(var(--tray) / 2 + 12px); top: -9px; font: 700 18px/1.4 var(--mono); color: var(--green); text-shadow: 0 0 6px #070b12, 0 0 6px #070b12; }
+.cable-admin.full .tray { background: var(--green); box-shadow: 0 0 26px var(--green); }
+.beam { position: absolute; top: 0; transform: translateX(-50%); background: linear-gradient(0deg, rgba(44, 232, 223, .75), rgba(44, 232, 223, .12)); animation: cable-beam .26s ease-out forwards; }
+@keyframes cable-beam { to { opacity: 0; transform: translateX(-50%) scaleX(.15); } }
+.spark { position: absolute; width: 6px; height: 6px; margin: -3px; }
+.boss > * { position: absolute; top: 0; left: 0; display: grid; place-items: center; font: 700 30px/1 var(--head); width: 44px; height: 44px; background: #ff6b6b; color: #2b0508; border-radius: 12px; box-shadow: 0 0 22px rgba(255, 107, 107, .5); }
+.boss > b { width: 76px; height: 68px; border-radius: 34px 34px 20px 20px; font: 700 28px/1 var(--mono); z-index: 1; }
+.boss.hurt > * { animation: cable-hurt .35s; }
+@keyframes cable-hurt { from { background: #fff; } }
+
 .cable.over { cursor: auto; }
-.cable.over :is(.cable-hud, .cable-admin, .extra, .say) { display: none; }
+.cable.over :is(.cable-hud, .cable-admin, .extra, .say, .beam, .spark) { display: none; }
 .cable-screen { display: none; }
 .cable.dark .cable-screen { position: absolute; inset: 0; display: block; overflow: auto; touch-action: auto; background: #04070c; padding: clamp(28px, 9vh, 90px) max(18px, 8vw); font: 16px/1.8 var(--mono); color: var(--text-2); animation: cable-dark .35s; }
 .cable-screen p { white-space: pre-wrap; overflow-wrap: anywhere; } .cable-screen .btn { cursor: pointer; font: 600 17px/1.6 var(--body); }
@@ -46,7 +59,11 @@ img.hole { opacity: .12; }
 
 @media (max-width: 640px) {
   .cable-hud { gap: 8px 14px; font-size: 13px; padding-inline: 12px; }
-  .cable-hud kbd, .cable-hud [data-got] { display: none; }
+  .cable-hud { flex-wrap: wrap; }
+  .cable-hud kbd { display: none; }
+  .cable-loss { order: 1; flex-basis: 100%; } .cable-loss i { max-width: none; }
+  .cable-hud [data-sound] { margin-left: auto; }
+  .boss > * { width: 34px; height: 34px; font-size: 23px; } .boss > b { width: 58px; height: 52px; font-size: 21px; }
   .cable-screen { font-size: 14px !important; }
 }
 @media (prefers-reduced-motion: reduce) { .home, .say, .cable.dark .cable-screen { animation-duration: .01s; } .say { animation: none; } }
