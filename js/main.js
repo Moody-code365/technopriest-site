@@ -1,6 +1,6 @@
 /* ============================================================
    technopriest.net / main.js
-   0) cog and skills  1) terminal  2) projects from GitHub
+   0) cog  1) terminal  2) projects from GitHub
    ============================================================ */
 
 (function () {
@@ -9,32 +9,6 @@
   document.getElementById('cog').innerHTML =
     '<g fill="#1b3a59">' + teeth + '<circle r="168"/></g><circle r="146" fill="#0a1322"/>' +
     '<circle r="146" fill="none" stroke="#2ce8df" stroke-width="2" stroke-dasharray="4 11"/>';
-
-  var strong = [
-    ['Linux', 'Debian, Ubuntu, Arch, WSL, systemd, logs, permissions, processes, SSH'],
-    ['Networks', 'TCP/IP, DNS, NAT, routing, HTTP/HTTPS, WireGuard, Tailscale, cabling'],
-    ['Virtualization, containers', 'Proxmox, VM, LXC, Docker, Docker Compose, Portainer'],
-    ['Monitoring', 'Zabbix, SNMPv3, Prometheus, Grafana, node_exporter, Telegram alerts'],
-    ['Cloudflare', 'Workers & Pages, DNS'],
-    ['Security', 'key-only access, least privilege, auto updates, secret encryption'],
-    ['Hardware', 'servers, PCs, laptops, phones: diagnostics, repair, builds, upgrades'],
-    ['Support, telephony', 'SIP, CRM'],
-    ['AI tools', 'Claude Code, Codex, OpenCode, MCP']
-  ];
-  var exp = [
-    ['IaC', 'Terraform, Ansible, SOPS'],
-    ['CI/CD', 'Git, GitHub Actions'],
-    ['Web', 'Nginx, Plesk, domain email (MX, SPF, DKIM)'],
-    ['Databases', 'MySQL, backups'],
-    ['Networks', 'MikroTik RouterOS, firewall, L2TP/IPsec'],
-    ['Code', 'Bash, Python: scripts and Telegram bots'],
-    ['Kubernetes', 'k3s']
-  ];
-  function rows(list) {
-    return list.map(function (r) { return '<div><dt>' + r[0] + '</dt><dd>' + r[1].replace('&', '&amp;') + '</dd></div>'; }).join('');
-  }
-  document.getElementById('strong').innerHTML = rows(strong);
-  document.getElementById('exp').innerHTML = rows(exp);
 })();
 
 /* ---------- 1) TERMINAL INTRO ---------- */

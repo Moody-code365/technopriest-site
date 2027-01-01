@@ -451,7 +451,7 @@
       '<span class="cable-loss"><span data-holes></span><i><b data-bar></b></i></span>' +
       '<button type="button" data-exit>Leave<kbd>Esc</kbd></button></div>' +
       '<div class="cable-banner" aria-live="polite" data-banner></div>' +
-      '<div class="cable-admin" data-admin><div class="tray" data-tray></div><img src="assets/favicon-192.png" alt="" width="64" height="64"></div>' +
+      '<div class="cable-admin" data-admin><div class="tray" data-tray></div><img src="assets/admin.webp" alt="" width="64" height="64"></div>' +
       '<div class="cable-screen" data-screen aria-live="polite"></div>';
     els = {};
     ['hop', 'got', 'holes', 'bar', 'exit', 'banner', 'admin', 'tray', 'screen'].forEach(function (k) { els[k] = ui.querySelector('[data-' + k + ']'); });

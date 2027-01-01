@@ -3,8 +3,17 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>MOODY · technopriest</title>
+<title>Moody technopriest: sysadmin and DevOps engineer, Almaty</title>
 <meta name="description" content="Filipp, sysadmin and DevOps engineer. Linux, networks, Proxmox, Docker, Zabbix, Terraform. Almaty, KZ." />
+<link rel="canonical" href="https://technopriest.net/" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://technopriest.net/" />
+<meta property="og:title" content="Moody technopriest" />
+<meta property="og:description" content="Sysadmin and DevOps engineer from Almaty. Servers, networks, infrastructure as code, and a site you can break." />
+<meta property="og:image" content="https://technopriest.net/assets/og.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
 <meta name="theme-color" content="#070b12" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -14,8 +23,46 @@
 <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png" />
 <link rel="icon" href="assets/favicon.ico" sizes="any" />
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ProfilePage",
+ "url": "https://technopriest.net/",
+ "mainEntity": {
+  "@type": "Person",
+  "name": "Filipp",
+  "alternateName": [
+   "Moody",
+   "technopriest"
+  ],
+  "jobTitle": "System administrator, DevOps engineer",
+  "url": "https://technopriest.net/",
+  "image": "https://technopriest.net/assets/avatar.png",
+  "email": "mailto:moody@technopriest.net",
+  "address": {
+   "@type": "PostalAddress",
+   "addressLocality": "Almaty",
+   "addressCountry": "KZ"
+  },
+  "sameAs": [
+   "https://github.com/Moody-code365",
+   "https://t.me/Mooo0dy"
+  ],
+  "knowsAbout": [
+   "Linux",
+   "Networks",
+   "Proxmox",
+   "Docker",
+   "Zabbix",
+   "Terraform",
+   "Ansible"
+  ]
+ }
+}
+</script>
 </head>
 <body>
+<a class="skip" href="#content">Skip to content</a>
 
 <header class="hero">
   <nav class="top wrap" aria-label="Sections">
@@ -35,12 +82,12 @@
     </div>
     <div class="icon" aria-hidden="true">
       <svg class="cog" id="cog" viewBox="-200 -200 400 400"></svg>
-      <img src="assets/avatar.png" alt="" width="512" height="512" />
+      <img src="assets/avatar.webp" alt="" width="512" height="512" fetchpriority="high" />
     </div>
   </div>
 </header>
 
-<main>
+<main id="content" tabindex="-1">
   <section class="wrap split" id="about">
     <div class="term" role="img" aria-label="Terminal: who Moody is, the path from repair to DevOps, and the state of the machine spirit">
       <div class="term-head"><i></i><i></i><i></i><span>moody@technopriest: ~</span></div>
@@ -62,8 +109,26 @@
   <section class="band" id="skills"><div class="wrap">
     <h2>Skills</h2>
     <div class="skills">
-      <div><h3>Strong</h3><dl id="strong"></dl></div>
-      <div class="exp"><h3>Hands-on experience</h3><dl id="exp"></dl></div>
+      <div><h3>Strong</h3><dl>
+        <div><dt>Linux</dt><dd>Debian, Ubuntu, Arch, WSL, systemd, logs, permissions, processes, SSH</dd></div>
+        <div><dt>Networks</dt><dd>TCP/IP, DNS, NAT, routing, HTTP/HTTPS, WireGuard, Tailscale, cabling</dd></div>
+        <div><dt>Virtualization, containers</dt><dd>Proxmox, VM, LXC, Docker, Docker Compose, Portainer</dd></div>
+        <div><dt>Monitoring</dt><dd>Zabbix, SNMPv3, Prometheus, Grafana, node_exporter, Telegram alerts</dd></div>
+        <div><dt>Cloudflare</dt><dd>Workers &amp; Pages, DNS</dd></div>
+        <div><dt>Security</dt><dd>key-only access, least privilege, auto updates, secret encryption</dd></div>
+        <div><dt>Hardware</dt><dd>servers, PCs, laptops, phones: diagnostics, repair, builds, upgrades</dd></div>
+        <div><dt>Support, telephony</dt><dd>SIP, CRM</dd></div>
+        <div><dt>AI tools</dt><dd>Claude Code, Codex, OpenCode, MCP</dd></div>
+      </dl></div>
+      <div class="exp"><h3>Hands-on experience</h3><dl>
+        <div><dt>IaC</dt><dd>Terraform, Ansible, SOPS</dd></div>
+        <div><dt>CI/CD</dt><dd>Git, GitHub Actions</dd></div>
+        <div><dt>Web</dt><dd>Nginx, Plesk, domain email (MX, SPF, DKIM)</dd></div>
+        <div><dt>Databases</dt><dd>MySQL, backups</dd></div>
+        <div><dt>Networks</dt><dd>MikroTik RouterOS, firewall, L2TP/IPsec</dd></div>
+        <div><dt>Code</dt><dd>Bash, Python: scripts and Telegram bots</dd></div>
+        <div><dt>Kubernetes</dt><dd>k3s</dd></div>
+      </dl></div>
     </div>
   </div></section>
 
