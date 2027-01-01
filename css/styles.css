@@ -28,7 +28,7 @@ h1 span { display: block; font-size: .5em; line-height: 1.15; color: var(--cyan)
 .role { font: 500 17px/1.4 var(--mono); color: var(--text-2); margin-top: 18px; }
 .lead { font-size: clamp(17px, 1.7vw, 20px); margin-top: 20px; max-width: 46ch; }
 .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
-.btn { font-weight: 600; text-decoration: none; background: var(--cyan); color: #04211f; border: 2px solid var(--cyan); border-radius: 8px; padding: 11px 22px; transition: background .15s, color .15s; }
+.btn { font: 600 17px/1.6 var(--body); cursor: pointer; text-decoration: none; background: var(--cyan); color: #04211f; border: 2px solid var(--cyan); border-radius: 8px; padding: 11px 22px; transition: background .15s, color .15s; }
 .btn:hover { background: #7ff5ef; }
 .btn.ghost { background: transparent; color: var(--text); border-color: #3a5878; }
 .btn.ghost:hover { border-color: var(--cyan); color: var(--cyan); }

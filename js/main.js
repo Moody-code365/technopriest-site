@@ -185,3 +185,26 @@
     .then(function (data) { render(data && data.projects ? data.projects : data); })
     .catch(function () { render(FALLBACK); });
 })();
+
+/* ---------- GAME: nothing is downloaded until the button is pressed ---------- */
+(function () {
+  var button = document.getElementById('pull');
+  if (!button) return;
+  button.hidden = false;
+
+  function add(tag, props) {
+    return new Promise(function (ok, fail) {
+      var el = Object.assign(document.createElement(tag), props, { onload: ok, onerror: fail });
+      document.head.append(el);
+    });
+  }
+
+  var loading;
+  button.addEventListener('click', function () {
+    loading = loading || Promise.all([
+      add('link', { rel: 'stylesheet', href: 'css/game.css?v=1' }),
+      add('script', { src: 'js/game.js?v=1' })
+    ]);
+    loading.then(function () { window.pullTheCable(button); }, function () { loading = null; });
+  });
+})();
