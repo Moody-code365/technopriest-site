@@ -6,6 +6,7 @@ x-packet { display: inline-block; }
 .pkt { z-index: 60; background-color: #0f1b2c; outline: 2px solid var(--cyan); outline-offset: 4px; border-radius: 4px; box-shadow: 0 0 0 4px #0f1b2c, 0 0 26px rgba(44, 232, 223, .45); will-change: transform; }
 .pkt:not(img) { position: relative; }
 .pkt.btn:not(.ghost) { background-color: var(--cyan); }
+.pkt.btn.ghost { background-color: #0f1b2c; }
 x-packet.pkt { background-color: var(--cyan); color: #04211f; text-shadow: none; box-shadow: 0 0 0 4px var(--cyan), 0 0 26px rgba(44, 232, 223, .45); }
 .hole { color: transparent !important; background: none !important; border-color: transparent !important; box-shadow: none !important; text-shadow: none !important; outline: 2px dashed rgba(255, 107, 107, .6); outline-offset: -1px; border-radius: 4px; }
 .hole * { visibility: hidden; }

@@ -22,7 +22,7 @@
     { at: '#contact', name: 'contact', boss: true, text: 'The OUTAGE. Get under it and shoot.' }
   ];
   var RANKS = [[0, 'Intern'], [1200, 'Helpdesk hero'], [2600, 'Junior admin'], [4500, 'Sysadmin'], [7000, 'Senior admin'], [10000, 'SRE'], [14000, 'Chosen of the Omnissiah']];
-  var MAX_HOLES = 12, BUFFER = 8, PATCH = 6, SLOT = 30, BOSS_HP = 24, BOSS = 'OUTAGE';
+  var MAX_HOLES = 12, BUFFER = 8, PATCH = 6, SLOT = 30, BOSS_HP = 20, BOSS = 'OUTAGE';
   var BLOCKS = '.cta .btn, .icon img, .term, .path li, .flow li, .tiles div, .proj-card, .links a';
   var TEXT_IN = 'h1, h2, h3, p, dt, dd, footer';
   var FALLING = 'h1, h2, h3, .top, .hero p, .icon, .term, .about p, .path li, .skills dl div, .sub, .flow li, .tiles div, .proj-card, .links a, footer span';
@@ -125,7 +125,7 @@
 
   /* ---------- launching ---------- */
   function flight() { return Math.max(1.5, 2.5 - s.hop * 0.18); }
-  function interval() { return Math.max(0.55, 0.95 - s.hop * 0.08); }
+  function interval() { return Math.max(0.6, 1 - s.hop * 0.08); }
   function lineY() { return innerHeight - 92; }
   function topY() { return lineY() - s.stack.length * SLOT; }
 
@@ -328,7 +328,7 @@
     b.next -= dt;
     b.backup -= dt;
     if (b.next <= 0) {
-      b.next = 1.5 + b.hp / BOSS_HP * 1.3;
+      b.next = 2 + b.hp / BOSS_HP;
       launchExtra('worm', Math.max(40, Math.min(innerWidth - 40, b.spots[0].x)), b.spots[0].y + 20);
     }
     if (b.backup <= 0) { b.backup = 16; launchExtra('backup'); }
@@ -495,6 +495,7 @@
       if (s.stack.length) shoot(); // nothing stays on the tray between hops
       else {
         s.playing = false;
+        heal(2); // a breather after every hop
         if (s.hop + 1 < HOPS.length) goTo(s.hop + 1);
         else return win();
       }
